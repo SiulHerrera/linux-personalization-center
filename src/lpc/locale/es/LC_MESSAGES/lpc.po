@@ -1,0 +1,1101 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: linux-personalization-center 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: es\n"
+
+msgid "(no folder selected)"
+msgstr "(ninguna carpeta seleccionada)"
+
+msgid "(none)"
+msgstr "(ninguno)"
+
+msgid "1 minute"
+msgstr "1 minuto"
+
+msgid "10 minutes"
+msgstr "10 minutos"
+
+msgid "15 minutes"
+msgstr "15 minutos"
+
+msgid "1x (default)"
+msgstr "1x (predeterminado)"
+
+msgid "2 minutes"
+msgstr "2 minutos"
+
+msgid "2x (HiDPI)"
+msgstr "2x (alta densidad)"
+
+msgid "30 minutes"
+msgstr "30 minutos"
+
+msgid "5 minutes"
+msgstr "5 minutos"
+
+msgid "60 minutes"
+msgstr "60 minutos"
+
+msgid "About"
+msgstr "Acerca de"
+
+msgid "About LPC"
+msgstr "Acerca de LPC"
+
+msgid "Accent color (GTK 3, experimental)"
+msgstr "Color de acento (GTK 3, experimental)"
+
+msgid "Accent color applied"
+msgstr "Color de acento aplicado"
+
+msgid "Accent color removed"
+msgstr "Color de acento eliminado"
+
+msgid "Active"
+msgstr "Activo"
+
+msgid "Active window opacity"
+msgstr "Opacidad de ventana activa"
+
+msgid "Active: {color}"
+msgstr "Activo: {color}"
+
+msgid "Adapter: {id} ({name})"
+msgstr "Adaptador: {id} ({name})"
+
+msgid "Adapter: {name} ({id})"
+msgstr "Adaptador: {name} ({id})"
+
+msgid "Always"
+msgstr "Siempre"
+
+msgid "Apply accent"
+msgstr "Aplicar acento"
+
+msgid "Apply accent color?"
+msgstr "¿Aplicar color de acento?"
+
+msgid "Apply changes"
+msgstr "Aplicar cambios"
+
+msgid "Apply changes ({count})"
+msgstr "Aplicar cambios ({count})"
+
+msgid "Apply these changes?"
+msgstr "¿Aplicar estos cambios?"
+
+msgid "Apply this profile?"
+msgstr "¿Aplicar este perfil?"
+
+msgid "Ask Light-locker to lock the session before suspend."
+msgstr "Pide a Light-locker que bloquee la sesión antes de suspender."
+
+msgid "Background color"
+msgstr "Color de fondo"
+
+msgid "Background image for the lock screen."
+msgstr "Imagen de fondo de la pantalla de bloqueo."
+
+msgid "Background style"
+msgstr "Estilo de fondo"
+
+msgid "Background, fit mode and slideshow."
+msgstr "Fondo, modo de ajuste y presentación."
+
+msgid "Backup restored"
+msgstr "Copia restaurada"
+
+msgid "Backups"
+msgstr "Copias de seguridad"
+
+msgid "Backups: {path}"
+msgstr "Copias: {path}"
+
+msgid "Blank screen after"
+msgstr "Apagar pantalla tras"
+
+msgid "Bottom"
+msgstr "Abajo"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Cannot preview this file: {path}"
+msgstr "No se puede previsualizar este archivo: {path}"
+
+msgid "Capabilities exported"
+msgstr "Capacidades exportadas"
+
+msgid "Center"
+msgstr "Centrar"
+
+msgid "Change reverted"
+msgstr "Cambio revertido"
+
+msgid "Changes:"
+msgstr "Cambios:"
+
+msgid "Choose a folder"
+msgstr "Elige una carpeta"
+
+msgid "Choose folder…"
+msgstr "Elegir carpeta…"
+
+msgid "Choose slideshow folder"
+msgstr "Elegir carpeta de diapositivas"
+
+msgid "Choose wallpaper image"
+msgstr "Elegir imagen de fondo"
+
+msgid "Choose…"
+msgstr "Elegir…"
+
+msgid "Click to choose a font"
+msgstr "Haz clic para elegir una fuente"
+
+msgid "Close"
+msgstr "Cerrar"
+
+msgid "Color used by the desktop background (solid color or gradient)."
+msgstr "Color usado por el fondo del escritorio (sólido o degradado)."
+
+msgid "Colors and themes"
+msgstr "Colores y temas"
+
+msgid "Could not apply the accent color"
+msgstr "No se pudo aplicar el color de acento"
+
+msgid "Could not apply the changes"
+msgstr "No se pudieron aplicar los cambios"
+
+msgid "Could not apply the profile"
+msgstr "No se pudo aplicar el perfil"
+
+msgid "Could not export"
+msgstr "No se pudo exportar"
+
+msgid "Could not export the profile"
+msgstr "No se pudo exportar el perfil"
+
+msgid "Could not install the fonts"
+msgstr "No se pudieron instalar las fuentes"
+
+msgid "Could not install the theme"
+msgstr "No se pudo instalar el tema"
+
+msgid "Could not list your fonts"
+msgstr "No se pudieron listar tus fuentes"
+
+msgid "Could not lock the session"
+msgstr "No se pudo bloquear la sesión"
+
+msgid "Could not open the font manager"
+msgstr "No se pudo abrir el gestor de fuentes"
+
+msgid "Could not read settings: {error}"
+msgstr "No se pudieron leer los ajustes: {error}"
+
+msgid "Could not read the profile"
+msgstr "No se pudo leer el perfil"
+
+msgid "Could not remove the accent color"
+msgstr "No se pudo quitar el color de acento"
+
+msgid "Could not remove the font"
+msgstr "No se pudo eliminar la fuente"
+
+msgid "Could not restart the panel"
+msgstr "No se pudo reiniciar el panel"
+
+msgid "Could not restore the backup"
+msgstr "No se pudo restaurar la copia"
+
+msgid "Could not revert"
+msgstr "No se pudo revertir"
+
+msgid "Could not start the slideshow"
+msgstr "No se pudo iniciar la presentación"
+
+msgid "Could not update autostart"
+msgstr "No se pudo actualizar el inicio automático"
+
+msgid "Created"
+msgstr "Creada"
+
+msgid "Cursor size"
+msgstr "Tamaño del cursor"
+
+msgid "Cursor size in pixels (0 keeps the theme default)."
+msgstr "Tamaño del cursor en píxeles (0 mantiene el valor del tema)."
+
+msgid "Cursor theme"
+msgstr "Tema de cursor"
+
+msgid "D-Bus session"
+msgstr "Sesión D-Bus"
+
+msgid "DPMS screen-off timeout for AC and battery."
+msgstr "Tiempo de apagado DPMS para corriente y batería."
+
+msgid "Dashboard"
+msgstr "Panel de inicio"
+
+msgid "Delete selected"
+msgstr "Eliminar seleccionada"
+
+msgid "Delete this backup?"
+msgstr "¿Eliminar esta copia?"
+
+msgid "Desktop"
+msgstr "Escritorio"
+
+msgid "Detect again"
+msgstr "Detectar de nuevo"
+
+msgid "Diagnostics"
+msgstr "Diagnóstico"
+
+msgid "Display manager"
+msgstr "Gestor de sesión"
+
+msgid "Distribution"
+msgstr "Distribución"
+
+msgid "Double-click to restore a backup"
+msgstr "Doble clic para restaurar una copia"
+
+msgid "Dry run: {state}"
+msgstr "Modo simulación: {state}"
+
+msgid "Event sounds used by the desktop."
+msgstr "Sonidos de eventos usados por el escritorio."
+
+msgid "Export capabilities"
+msgstr "Exportar capacidades"
+
+msgid "Export profile"
+msgstr "Exportar perfil"
+
+msgid "Export profile…"
+msgstr "Exportar perfil…"
+
+msgid "Export/import versioned JSON profiles and restore any backup. Every change made by LPC is listed here with its previous and new value."
+msgstr "Exporta e importa perfiles JSON versionados y restaura cualquier copia. Cada cambio de LPC aparece aquí con su valor anterior y nuevo."
+
+msgid "Family"
+msgstr "Familia"
+
+msgid "File"
+msgstr "Archivo"
+
+msgid "Fill (zoom)"
+msgstr "Rellenar (zoom)"
+
+msgid "Filter families…"
+msgstr "Filtrar familias…"
+
+msgid "Fit (scaled)"
+msgstr "Ajustar (escalado)"
+
+msgid "Fit mode"
+msgstr "Modo de ajuste"
+
+msgid "Font files"
+msgstr "Archivos de fuente"
+
+msgid "Font used by GTK applications, e.g. 'Sans 10'."
+msgstr "Fuente usada por las aplicaciones GTK, p. ej. 'Sans 10'."
+
+msgid "Font used by terminals and code editors, e.g. 'Monospace 10'."
+msgstr "Fuente usada por terminales y editores de código, p. ej. 'Monospace 10'."
+
+msgid "Font used for Xfwm4 window titles."
+msgstr "Fuente usada en los títulos de ventana de Xfwm4."
+
+msgid "Fonts"
+msgstr "Fuentes"
+
+msgid "Fonts installed"
+msgstr "Fuentes instaladas"
+
+msgid "Free space in HOME"
+msgstr "Espacio libre en HOME"
+
+msgid "GPU"
+msgstr "GPU"
+
+msgid "GTK 3 only; apps must be restarted. gtk.css is backed up."
+msgstr "Solo GTK 3; reinicia las apps. gtk.css se respalda."
+
+msgid "GTK theme"
+msgstr "Tema GTK"
+
+msgid "Geometry, color and autohide work; no all-monitors span; Whisker menu options are plugin-managed"
+msgstr "Geometría, color y ocultación automática funcionan; no hay panel en todos los monitores; el menú Whisker se gestiona en su plugin"
+
+msgid "Geometry, color, opacity and autohide use xfce4-panel's native settings. Menu options are managed by the Whisker Menu plugin."
+msgstr "Geometría, color, opacidad y ocultación usan los ajustes nativos de xfce4-panel. Las opciones de menú las gestiona el plugin Whisker Menu."
+
+msgid "Global light/dark preference"
+msgstr "Preferencia global claro/oscuro"
+
+msgid "Gradient end color"
+msgstr "Color final del degradado"
+
+msgid "Hardware/software summary and live capability matrix"
+msgstr "Resumen de hardware/software y matriz de capacidades en vivo"
+
+msgid "Hide the panel automatically."
+msgstr "Oculta el panel automáticamente."
+
+msgid "High"
+msgstr "Alto"
+
+msgid "History"
+msgstr "Historial"
+
+msgid "History: {path}"
+msgstr "Historial: {path}"
+
+msgid "Horizontal gradient"
+msgstr "Degradado horizontal"
+
+msgid "How the image is fitted to the screen (zoom, scaled, stretch, tile, center or none)."
+msgstr "Cómo se ajusta la imagen a la pantalla (zoom, escalado, estirado, mosaico, centrado o ninguno)."
+
+msgid "Icon theme"
+msgstr "Tema de iconos"
+
+msgid "Icon theme used by GTK applications and the panel."
+msgstr "Tema de iconos usado por las aplicaciones GTK y el panel."
+
+msgid "If nothing happens, use your session menu."
+msgstr "Si no ocurre nada, usa el menú de sesión."
+
+msgid "Image file used as the desktop background. The result is verified against the X11 desktop property."
+msgstr "Archivo de imagen usado como fondo del escritorio. El resultado se verifica contra la propiedad X11 del escritorio."
+
+msgid "Image, color and fit mode use xfdesktop's native settings; the slideshow is managed by LPC."
+msgstr "La imagen, el color y el modo de ajuste usan los ajustes nativos de xfdesktop; la presentación la gestiona LPC."
+
+msgid "Image, color and fit modes are native; slideshow is LPC-managed; span is unavailable"
+msgstr "Imagen, color y modos de ajuste son nativos; la presentación la gestiona LPC; no hay modo expandido"
+
+msgid "Import profile"
+msgstr "Importar perfil"
+
+msgid "Import profile…"
+msgstr "Importar perfil…"
+
+msgid "Inactive"
+msgstr "Inactivo"
+
+msgid "Inactive window opacity"
+msgstr "Opacidad de ventana inactiva"
+
+msgid "Install font files…"
+msgstr "Instalar archivos de fuente…"
+
+msgid "Install fonts"
+msgstr "Instalar fuentes"
+
+msgid "Install theme"
+msgstr "Instalar tema"
+
+msgid "Install theme from file…"
+msgstr "Instalar tema desde archivo…"
+
+msgid "Install this theme?"
+msgstr "¿Instalar este tema?"
+
+msgid "Install {count} font file(s)?"
+msgstr "¿Instalar {count} archivo(s) de fuente?"
+
+msgid "Installed families and your own fonts."
+msgstr "Familias instaladas y tus propias fuentes."
+
+msgid "Installed font families"
+msgstr "Familias instaladas"
+
+msgid "Intelligently"
+msgstr "Inteligente"
+
+msgid "Interface font"
+msgstr "Fuente de la interfaz"
+
+msgid "Interface language:"
+msgstr "Idioma de la interfaz:"
+
+msgid "Interval (seconds):"
+msgstr "Intervalo (segundos):"
+
+msgid "Kernel"
+msgstr "Kernel"
+
+msgid "Kind"
+msgstr "Tipo"
+
+msgid "LPC manages the timer; it runs while LPC or its autostart entry is active. Every change is backed up and recorded."
+msgstr "LPC gestiona el temporizador; funciona mientras LPC o su inicio automático estén activos. Cada cambio se respalda y se registra."
+
+msgid "LPC profile"
+msgstr "Perfil LPC"
+
+msgid "LPC will write {color} into a managed GTK 3 CSS file and add an @import line to gtk.css. The previous files are backed up. GTK 3 applications need to be restarted."
+msgstr "LPC escribirá {color} en un CSS GTK 3 gestionado y añadirá una línea @import a gtk.css. Los archivos anteriores se respaldan. Las aplicaciones GTK 3 deben reiniciarse."
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Language saved"
+msgstr "Idioma guardado"
+
+msgid "Language, diagnostics and logs."
+msgstr "Idioma, diagnóstico y registros."
+
+msgid "Language, diagnostics, logs and version information."
+msgstr "Idioma, diagnóstico, registros e información de versión."
+
+msgid "Left"
+msgstr "Izquierda"
+
+msgid "License: MIT. No telemetry, no network access, no secrets in logs."
+msgstr "Licencia MIT. Sin telemetría, sin acceso a red y sin secretos en los registros."
+
+msgid "Light-locker 1.8 draws its own lock window and exposes no wallpaper setting. LightDM greeter customization requires editing /etc/lightdm with root and there is no AccountsService on this system; LPC will not do that silently."
+msgstr "Light-locker 1.8 dibuja su propia ventana de bloqueo y no expone ajuste de fondo. Personalizar el greeter de LightDM exige editar /etc/lightdm como root y en este sistema no hay AccountsService; LPC no lo hará en silencio."
+
+msgid "Light-locker controls the lock screen; its wallpaper cannot be customized."
+msgstr "Light-locker controla el bloqueo; su fondo no se puede personalizar."
+
+msgid "Light-locker does not display notification contents on its lock screen."
+msgstr "Light-locker no muestra el contenido de las notificaciones en su pantalla de bloqueo."
+
+msgid "Linux desktop personalization with native APIs, backups and rollback."
+msgstr "Personalización del escritorio Linux con APIs nativas, copias y reversión."
+
+msgid "List, preview, install and remove user fonts with fontconfig"
+msgstr "Lista, vista previa, instalación y eliminación de fuentes de usuario con fontconfig"
+
+msgid "Lock now and screen timeouts. Wallpaper and notifications on the lock screen are not supported by Light-locker 1.8 and are shown as unavailable."
+msgstr "Bloqueo inmediato y tiempos de apagado. Light-locker 1.8 no permite personalizar el fondo ni las notificaciones de la pantalla de bloqueo; se muestran como no disponibles."
+
+msgid "Lock now and timeouts; Light-locker's lock screen cannot be customized"
+msgstr "Bloqueo inmediato y tiempos de espera; la pantalla de Light-locker no se puede personalizar"
+
+msgid "Lock panel position"
+msgstr "Bloquear posición del panel"
+
+msgid "Lock requested"
+msgstr "Bloqueo solicitado"
+
+msgid "Lock screen"
+msgstr "Pantalla de bloqueo"
+
+msgid "Lock screen wallpaper"
+msgstr "Fondo de pantalla de bloqueo"
+
+msgid "Lock the session now"
+msgstr "Bloquear la sesión ahora"
+
+msgid "Lock the session?"
+msgstr "¿Bloquear la sesión?"
+
+msgid "Lock when suspending"
+msgstr "Bloquear al suspender"
+
+msgid "Locked by the desktop"
+msgstr "Bloqueado por el escritorio"
+
+msgid "Locking and screen timeouts."
+msgstr "Bloqueo y tiempos de pantalla."
+
+msgid "Logs"
+msgstr "Registros"
+
+msgid "Low"
+msgstr "Bajo"
+
+msgid "Managed below"
+msgstr "Se gestiona abajo"
+
+msgid "Medium"
+msgstr "Medio"
+
+msgid "Memory"
+msgstr "Memoria"
+
+msgid "Menu"
+msgstr "Menú"
+
+msgid "Modules and capabilities"
+msgstr "Módulos y capacidades"
+
+msgid "Monospace font"
+msgstr "Fuente monoespaciada"
+
+msgid "Mouse cursor theme. Only themes with a cursors/ directory are listed."
+msgstr "Tema del cursor. Solo se listan los temas con directorio cursors/."
+
+msgid "Move the panel to a screen edge. A panel restart is required."
+msgstr "Mueve el panel a un borde de la pantalla. Requiere reiniciar el panel."
+
+msgid "Native, modular and reversible Linux desktop personalization."
+msgstr "Personalización del escritorio Linux nativa, modular y reversible."
+
+msgid "Needs restart"
+msgstr "Requiere reinicio"
+
+msgid "Never"
+msgstr "Nunca"
+
+msgid "New"
+msgstr "Nuevo"
+
+msgid "No Whisker Menu plugin detected; XFCE's application menu offers no recent-apps settings."
+msgstr "No se detectó el plugin Whisker Menu; el menú de aplicaciones de XFCE no ofrece ajustes de apps recientes."
+
+msgid "No font manager is installed on this system."
+msgstr "No hay un gestor de fuentes instalado en este sistema."
+
+msgid "No fonts detected (fontconfig unavailable?)"
+msgstr "No se detectaron fuentes (¿fontconfig no disponible?)"
+
+msgid "No native accent API exists in XFCE 4.18. LPC writes a managed CSS file and adds one @import line to gtk.css (both backed up). It affects GTK 3 apps only; restart them to see the color. Xfwm4 and Qt are unaffected."
+msgstr "XFCE 4.18 no tiene API nativa de color de acento. LPC escribe un CSS gestionado y añade una línea @import a gtk.css (ambos con copia). Solo afecta a apps GTK 3; reinícialas para ver el color. Xfwm4 y Qt no se ven afectados."
+
+msgid "No native accent API. LPC writes a managed GTK 3 CSS file and adds an @import block to gtk.css (with backup). GTK 3 only; Xfwm4/Qt are unaffected."
+msgstr "No hay API nativa de acento. LPC escribe un CSS GTK 3 gestionado y añade un bloque @import a gtk.css (con copia). Solo GTK 3; Xfwm4/Qt no se ven afectados."
+
+msgid "No settings are available for this module."
+msgstr "No hay ajustes disponibles para este módulo."
+
+msgid "No settings match “{text}”"
+msgstr "Ningún ajuste coincide con «{text}»"
+
+msgid "No wallpaper image selected"
+msgstr "Ninguna imagen de fondo seleccionada"
+
+msgid "None"
+msgstr "Ninguno"
+
+msgid "Not available"
+msgstr "No disponible"
+
+msgid "Not supported"
+msgstr "No soportado"
+
+msgid "Nothing to apply"
+msgstr "Nada que aplicar"
+
+msgid "Notifications on lock screen"
+msgstr "Notificaciones en pantalla de bloqueo"
+
+msgid "Only user fonts are removed. A backup is kept so the change can be reverted."
+msgstr "Solo se eliminan fuentes de usuario. Se guarda una copia para poder revertir."
+
+msgid "Open"
+msgstr "Abrir"
+
+msgid "Open backups folder"
+msgstr "Abrir carpeta de copias"
+
+msgid "Open folder"
+msgstr "Abrir carpeta"
+
+msgid "Open font manager"
+msgstr "Abrir gestor de fuentes"
+
+msgid "Open logs"
+msgstr "Abrir registros"
+
+msgid "Open logs folder"
+msgstr "Abrir carpeta de registros"
+
+msgid "OpenGL is software-rendered (no hardware acceleration)"
+msgstr "OpenGL se renderiza por software (sin aceleración de hardware)"
+
+msgid "Packages"
+msgstr "Paquetes"
+
+msgid "Panel and taskbar"
+msgstr "Panel y barra de tareas"
+
+msgid "Panel background color"
+msgstr "Color de fondo del panel"
+
+msgid "Panel geometry. Some changes apply immediately; others may need a panel restart."
+msgstr "Geometría del panel. Algunos cambios se aplican al instante; otros pueden necesitar reiniciar el panel."
+
+msgid "Panel icon size"
+msgstr "Tamaño de iconos del panel"
+
+msgid "Panel length"
+msgstr "Longitud del panel"
+
+msgid "Panel opacity"
+msgstr "Opacidad del panel"
+
+msgid "Panel position"
+msgstr "Posición del panel"
+
+msgid "Panel position, size and appearance."
+msgstr "Posición, tamaño y aspecto del panel."
+
+msgid "Panel restarted"
+msgstr "Panel reiniciado"
+
+msgid "Panel size"
+msgstr "Tamaño del panel"
+
+msgid "Panel transparency when the pointer is not over it (requires compositing)."
+msgstr "Transparencia del panel cuando el puntero no está encima (requiere composición)."
+
+msgid "Panel visibility"
+msgstr "Visibilidad del panel"
+
+msgid "Partial"
+msgstr "Parcial"
+
+msgid "Position and orientation changes are stored immediately but XFCE applies them after restarting xfce4-panel. Restarting makes the panel disappear and reappear; open applications are not affected."
+msgstr "Los cambios de posición y orientación se guardan al instante, pero XFCE los aplica al reiniciar xfce4-panel. El panel desaparece y reaparece; las aplicaciones abiertas no se ven afectadas."
+
+msgid "Position changes are applied after restarting the panel."
+msgstr "Los cambios de posición se aplican al reiniciar el panel."
+
+msgid "Prevent dragging the panel with the mouse."
+msgstr "Impide arrastrar el panel con el ratón."
+
+msgid "Preview"
+msgstr "Vista previa"
+
+msgid "Preview installed font families and install or remove your own fonts. Only fonts in your user directories can be removed."
+msgstr "Previsualiza las familias instaladas e instala o elimina tus propias fuentes. Solo se pueden eliminar fuentes de tus directorios de usuario."
+
+msgid "Preview reflects the selected file. The actual wallpaper is verified against the X11 desktop property after applying."
+msgstr "La vista previa refleja el archivo seleccionado. El fondo real se verifica contra la propiedad X11 del escritorio tras aplicarlo."
+
+msgid "Previous"
+msgstr "Anterior"
+
+msgid "Profile applied"
+msgstr "Perfil aplicado"
+
+msgid "Profile exported"
+msgstr "Perfil exportado"
+
+msgid "Profiles and history"
+msgstr "Perfiles e historial"
+
+msgid "Profiles, backups and history."
+msgstr "Perfiles, copias e historial."
+
+msgid "Python / GTK"
+msgstr "Python / GTK"
+
+msgid "Reason"
+msgstr "Motivo"
+
+msgid "Refresh current page"
+msgstr "Actualizar página actual"
+
+msgid "Refresh fonts"
+msgstr "Actualizar fuentes"
+
+msgid "Refresh logs"
+msgstr "Actualizar registros"
+
+msgid "Reload values from the desktop"
+msgstr "Recargar valores del escritorio"
+
+msgid "Remove accent"
+msgstr "Quitar acento"
+
+msgid "Remove selected"
+msgstr "Eliminar seleccionada"
+
+msgid "Remove {name}?"
+msgstr "¿Eliminar {name}?"
+
+msgid "Resolution"
+msgstr "Resolución"
+
+msgid "Restart GTK 3 applications to see the change."
+msgstr "Reinicia las aplicaciones GTK 3 para ver el cambio."
+
+msgid "Restart applications"
+msgstr "Reiniciar aplicaciones"
+
+msgid "Restart applications to see this change."
+msgstr "Reinicia las aplicaciones para ver el cambio."
+
+msgid "Restart the panel"
+msgstr "Reiniciar el panel"
+
+msgid "Restart the panel?"
+msgstr "¿Reiniciar el panel?"
+
+msgid "Restore selected"
+msgstr "Restaurar seleccionada"
+
+msgid "Restore this backup?"
+msgstr "¿Restaurar esta copia?"
+
+msgid "Revert last change"
+msgstr "Revertir último cambio"
+
+msgid "Revert the last change?"
+msgstr "¿Revertir el último cambio?"
+
+msgid "Right"
+msgstr "Derecha"
+
+msgid "Risk: {risk}"
+msgstr "Riesgo: {risk}"
+
+msgid "Rotate wallpapers on a timer."
+msgstr "Rotar fondos con un temporizador."
+
+msgid "Run diagnostics"
+msgstr "Ejecutar diagnóstico"
+
+msgid "Running: {count} image(s) every {seconds}s"
+msgstr "En marcha: {count} imagen(es) cada {seconds} s"
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "Screen-blank timeout for AC and battery."
+msgstr "Tiempo de apagado de pantalla para corriente y batería."
+
+msgid "Search results ({count})"
+msgstr "Resultados ({count})"
+
+msgid "Search settings…"
+msgstr "Buscar ajustes…"
+
+msgid "Select a backup"
+msgstr "Selecciona una copia"
+
+msgid "Select a backup first."
+msgstr "Selecciona una copia primero."
+
+msgid "Select a family"
+msgstr "Selecciona una familia"
+
+msgid "Select a folder with images first."
+msgstr "Selecciona primero una carpeta con imágenes."
+
+msgid "Select a font"
+msgstr "Selecciona una fuente"
+
+msgid "Select one of your fonts first."
+msgstr "Selecciona primero una de tus fuentes."
+
+msgid "Selected color for GTK 3 widgets."
+msgstr "Color seleccionado para los widgets GTK 3."
+
+msgid "Session"
+msgstr "Sesión"
+
+msgid "Setting"
+msgstr "Ajuste"
+
+msgid "Settings"
+msgstr "Ajustes"
+
+msgid "Settings and about"
+msgstr "Ajustes y acerca de"
+
+msgid "Show logs"
+msgstr "Ver registros"
+
+msgid "Show notification details while the session is locked."
+msgstr "Muestra detalles de notificaciones con la sesión bloqueada."
+
+msgid "Show panel on all monitors"
+msgstr "Mostrar panel en todos los monitores"
+
+msgid "Slideshow"
+msgstr "Presentación"
+
+msgid "Slideshow (managed by LPC)"
+msgstr "Presentación (gestionada por LPC)"
+
+msgid "Software rendering: previews use the CPU."
+msgstr "Render por software: las vistas previas usan la CPU."
+
+msgid "Solid color"
+msgstr "Color sólido"
+
+msgid "Solid color or gradient used when the image is hidden/absent."
+msgstr "Color sólido o degradado usado cuando la imagen está oculta o ausente."
+
+msgid "Solid panel background (alpha supported). Also writes a managed block to gtk.css when a custom theme forces the panel color; the panel is restarted to reload CSS."
+msgstr "Fondo sólido del panel (admite alfa). También escribe un bloque gestionado en gtk.css cuando un tema personalizado fija el color del panel; el panel se reinicia para recargar el CSS."
+
+msgid "Some changes are marked as medium/high risk or require a restart. A backup is created before applying."
+msgstr "Algunos cambios son de riesgo medio/alto o requieren reinicio. Se crea una copia antes de aplicar."
+
+msgid "Some changes are marked as medium/high risk. A backup is created first."
+msgstr "Algunos cambios son de riesgo medio/alto. Se crea una copia antes."
+
+msgid "Sound theme"
+msgstr "Tema de sonido"
+
+msgid "Span across monitors"
+msgstr "Expandir entre monitores"
+
+msgid "Span the panel across every display."
+msgstr "Extiende el panel por todas las pantallas."
+
+msgid "Start"
+msgstr "Iniciar"
+
+msgid "Start automatically when I log in"
+msgstr "Iniciar automáticamente al entrar"
+
+msgid "Start menu options (recent apps, view mode)"
+msgstr "Opciones del menú de inicio (apps recientes, modo de vista)"
+
+msgid "Stop"
+msgstr "Detener"
+
+msgid "Stopped"
+msgstr "Detenida"
+
+msgid "Stretch"
+msgstr "Estirar"
+
+msgid "Stretch one image across all outputs."
+msgstr "Estirar una sola imagen en todas las salidas."
+
+msgid "Style"
+msgstr "Estilo"
+
+msgid "Supported"
+msgstr "Soportado"
+
+msgid "Supported: .zip, .tar, .tar.gz, .tar.xz, .tar.bz2 containing gtk-3.0/, xfwm4/, cursors/ or an icon theme. Archives are treated as untrusted and installed only in your user directory, with a backup."
+msgstr "Formatos: .zip, .tar, .tar.gz, .tar.xz, .tar.bz2 que contengan gtk-3.0/, xfwm4/, cursors/ o un tema de iconos. Los archivos se tratan como no confiables y se instalan solo en tu directorio de usuario, con copia de seguridad."
+
+msgid "System"
+msgstr "Sistema"
+
+msgid "System default"
+msgstr "Predeterminado del sistema"
+
+msgid "System language"
+msgstr "Idioma del sistema"
+
+msgid "System summary and capability matrix."
+msgstr "Resumen del equipo y matriz de capacidades."
+
+msgid "System-wide light/dark color preference."
+msgstr "Preferencia global de color claro/oscuro."
+
+msgid "The applied wallpaper is verified against the X11 property."
+msgstr "El fondo aplicado se verifica contra la propiedad X11."
+
+msgid "The archive will be inspected and extracted into your user themes directory. Archives can contain CSS that changes how applications look; only install files you trust. A backup is kept."
+msgstr "El archivo se inspeccionará y extraerá en tu directorio de temas de usuario. Puede contener CSS que cambie el aspecto de las aplicaciones; instala solo archivos de confianza. Se guarda una copia."
+
+msgid "The backup is removed permanently; this cannot be undone."
+msgstr "La copia se elimina de forma permanente; no se puede deshacer."
+
+msgid "The change is stored; open applications may need to be restarted to use it."
+msgstr "El cambio está guardado; puede que las aplicaciones abiertas necesiten reiniciarse."
+
+msgid "The changes were rolled back"
+msgstr "Los cambios se revirtieron"
+
+msgid "The interface language will change the next time LPC starts."
+msgstr "El idioma de la interfaz cambiará la próxima vez que inicies LPC."
+
+msgid "The log is empty."
+msgstr "El registro está vacío."
+
+msgid "The new families are now available."
+msgstr "Las nuevas familias ya están disponibles."
+
+msgid "The panel has been restarted."
+msgstr "El panel se ha reiniciado."
+
+msgid "The panel settings are stored, but XFCE applies position/orientation changes only after restarting xfce4-panel. The panel will disappear and reappear; your applications stay open."
+msgstr "Los ajustes del panel están guardados, pero XFCE aplica posición y orientación solo tras reiniciar xfce4-panel. El panel desaparecerá y reaparecerá; tus aplicaciones seguirán abiertas."
+
+msgid "The panel will be restarted automatically after applying."
+msgstr "El panel se reiniciará automáticamente al aplicar."
+
+msgid "The profile matches the current settings."
+msgstr "El perfil coincide con los ajustes actuales."
+
+msgid "The profile was rolled back"
+msgstr "El perfil se revirtió"
+
+msgid "The screen will be locked immediately; you will need your password to return."
+msgstr "La pantalla se bloqueará de inmediato; necesitarás tu contraseña para volver."
+
+msgid "The values and files stored in this backup will be restored. The current values are saved in a new history entry when possible."
+msgstr "Se restaurarán los valores y archivos guardados en esta copia. Los valores actuales se guardan en una nueva entrada del historial cuando es posible."
+
+msgid "The values from the last applied backup will be restored."
+msgstr "Se restaurarán los valores de la última copia aplicada."
+
+msgid "Theme archives"
+msgstr "Archivos de tema"
+
+msgid "Theme installed"
+msgstr "Tema instalado"
+
+msgid "Theme used by GTK 3 applications. Applied live by xfsettingsd."
+msgstr "Tema usado por las aplicaciones GTK 3. xfsettingsd lo aplica en vivo."
+
+msgid "Themes, icons, cursors and fonts. Applied live by XFCE."
+msgstr "Temas, iconos, cursores y fuentes. XFCE los aplica en vivo."
+
+msgid "Themes, icons, cursors, fonts and opacity work; no native global dark mode, accent color or sound theme"
+msgstr "Temas, iconos, cursores, fuentes y opacidad funcionan; no hay modo oscuro global, color de acento ni tema de sonido nativos"
+
+msgid "They will be copied to ~/.local/share/fonts/lpc and the font cache refreshed."
+msgstr "Se copiarán a ~/.local/share/fonts/lpc y se actualizará la caché de fuentes."
+
+msgid "This backup includes panel settings. Restart xfce4-panel now?"
+msgstr "Esta copia incluye ajustes del panel. ¿Reiniciar xfce4-panel ahora?"
+
+msgid "Tile"
+msgstr "Mosaico"
+
+msgid "Timeout changes are stored in xfce4-power-manager. DPMS is currently disabled (xset), so screen blanking will not happen until it is re-enabled; LPC does not change that autostart."
+msgstr "Los tiempos se guardan en xfce4-power-manager. DPMS está desactivado (xset), así que la pantalla no se apagará hasta reactivarlo; LPC no modifica ese autostart."
+
+msgid "Timeout changes are stored in xfce4-power-manager. Light-locker handles locking."
+msgstr "Los tiempos se guardan en xfce4-power-manager. Light-locker gestiona el bloqueo."
+
+msgid "Top"
+msgstr "Arriba"
+
+msgid "Turn off screen after"
+msgstr "Apagar pantalla tras"
+
+msgid "Unexpected error"
+msgstr "Error inesperado"
+
+msgid "Unknown error"
+msgstr "Error desconocido"
+
+msgid "Verification failed."
+msgstr "Falló la verificación."
+
+msgid "Versioned JSON profiles, backups and per-change history"
+msgstr "Perfiles JSON versionados, copias de seguridad e historial por cambio"
+
+msgid "Vertical gradient"
+msgstr "Degradado vertical"
+
+msgid "Wallpaper"
+msgstr "Fondo de pantalla"
+
+msgid "Wallpaper image"
+msgstr "Imagen de fondo"
+
+msgid "Warnings:"
+msgstr "Avisos:"
+
+msgid "What LPC detects on this machine and what it can change safely."
+msgstr "Lo que LPC detecta en este equipo y lo que puede cambiar de forma segura."
+
+msgid "When"
+msgstr "Cuándo"
+
+msgid "Whisker Menu behavior such as recent applications."
+msgstr "Comportamiento de Whisker Menu, como las aplicaciones recientes."
+
+msgid "Whisker Menu is installed (plugin 6). Its rc file is intentionally not edited by this build to avoid corrupting the plugin; use the plugin's own preferences or the verified xfconf settings."
+msgstr "Whisker Menu está instalado (plugin 6). Esta versión no edita su archivo rc para no corromper el plugin; usa sus propias preferencias o los ajustes xfconf verificados."
+
+msgid "Window decoration opacity (requires compositing, currently enabled)."
+msgstr "Opacidad de las decoraciones (requiere composición, actualmente activa)."
+
+msgid "Window manager theme"
+msgstr "Tema del gestor de ventanas"
+
+msgid "Window scaling"
+msgstr "Escalado de ventanas"
+
+msgid "Window title font"
+msgstr "Fuente del título de ventana"
+
+msgid "XFCE 4.18 has no global color-scheme switch. LPC offers paired theme presets instead; the freedesktop color-scheme portal value is read-only for apps."
+msgstr "XFCE 4.18 no tiene conmutador global de esquema de color. LPC ofrece pares de temas; el valor color-scheme del portal freedesktop es de solo lectura para las apps."
+
+msgid "XFCE 4.18 has no sound-theme selector and does not consume the GNOME sound-theme setting."
+msgstr "XFCE 4.18 no tiene selector de tema de sonido y no usa el ajuste de sonido de GNOME."
+
+msgid "XFCE 4.18 has no spanning mode for a single wallpaper; only per-monitor backgrounds are available."
+msgstr "XFCE 4.18 no tiene modo expandido para un solo fondo; solo hay fondos por monitor."
+
+msgid "XFCE 4.18 only pins a panel to one output (output-name). Spanning all monitors requires XFCE 4.20+."
+msgstr "XFCE 4.18 solo fija el panel a una salida (output-name). Abarcar todos los monitores requiere XFCE 4.20+."
+
+msgid "XFCE 4.18 supports 1x or 2x window scaling. Applications must be restarted to pick it up."
+msgstr "XFCE 4.18 admite escalado 1x o 2x. Hay que reiniciar las aplicaciones para aplicarlo."
+
+msgid "XFCE applies theme, icon, cursor and font changes live. Dark/light presets are paired themes; there is no global color-scheme switch in XFCE 4.18."
+msgstr "XFCE aplica los cambios de tema, iconos, cursor y fuentes en vivo. Los presets claro/oscuro son pares de temas; XFCE 4.18 no tiene un conmutador global de esquema de color."
+
+msgid "XFCE_DESKTOP_WINDOW present"
+msgstr "XFCE_DESKTOP_WINDOW presente"
+
+msgid "Xfwm4 window decorations (title bars and borders)."
+msgstr "Decoraciones de Xfwm4 (barras de título y bordes)."
+
+msgid "Your fonts"
+msgstr "Tus fuentes"
+
+msgid "available"
+msgstr "disponible"
+
+msgid "gtk.css was restored from the backup."
+msgstr "gtk.css se restauró desde la copia."
+
+msgid "no"
+msgstr "no"
+
+msgid "no desktop signals detected"
+msgstr "no se detectaron señales de escritorio"
+
+msgid "org.xfce.Xfconf present"
+msgstr "org.xfce.Xfconf presente"
+
+msgid "xfce4-panel will be restarted now. Your applications stay open."
+msgstr "Se reiniciará xfce4-panel ahora. Tus aplicaciones siguen abiertas."
+
+msgid "xfconf-query channels available"
+msgstr "canales de xfconf-query disponibles"
+
+msgid "xfdesktop 4.18 has no native slideshow. LPC advances the wallpaper with a timer; it only runs while LPC is open or its autostart entry is active. Every change is backed up and recorded."
+msgstr "xfdesktop 4.18 no tiene presentación nativa. LPC avanza el fondo con un temporizador; solo funciona mientras LPC está abierto o su entrada de inicio automático está activa. Cada cambio se respalda y se registra."
+
+msgid "xfdesktop has no native slideshow. LPC runs its own timer; it only advances while LPC (or its autostart entry) is running."
+msgstr "xfdesktop no tiene presentación nativa. LPC usa su propio temporizador; solo avanza mientras LPC (o su entrada de inicio) está activo."
+
+msgid "yes"
+msgstr "sí"
+
+msgid "{count} setting(s) applied. Backup: {backup}"
+msgstr "{count} ajuste(s) aplicados. Copia: {backup}"
+
+msgid "{count} setting(s) restored."
+msgstr "{count} ajuste(s) restaurados."
+
+msgid "{kind} '{name}' was installed in {path}. Select it in the lists above."
+msgstr "Se instaló {kind} '{name}' en {path}. Selecciónalo en las listas de arriba."
+
+msgid "• Software rendering detected: previews use the CPU."
+msgstr "• Render por software detectado: las vistas previas usan la CPU."

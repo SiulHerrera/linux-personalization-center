@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+*.egg
+
+# Test / tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Packaging artifacts
+packaging/build/
+*.deb
+*.AppImage
+
+# Local scratch data
+.tmp/
+
+# Local runtime data (never commit user backups/profiles)
+*.log
+*.jsonl
+lpc-profile*.json
+
+# Editors
+.vscode/
+.idea/
+*~
+*.swp
+*.swo
+
+# Local secrets / backups
+.env
+.env.*
+*.bak
+*.orig
+*.rej

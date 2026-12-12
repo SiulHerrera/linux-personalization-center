@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=Linux Personalization Center
+Name[es]=Centro de Personalización de Linux
+GenericName=Desktop personalization
+GenericName[es]=Personalización del escritorio
+Comment=Customize wallpaper, themes, fonts and panel with backups and rollback
+Comment[es]=Personaliza fondo, temas, fuentes y panel con copias y reversión
+Exec=lpc gui
+TryExec=lpc
+Icon=lpc
+Terminal=false
+Categories=Settings;DesktopSettings;
+Keywords=wallpaper;theme;fonts;panel;desktop;personalization;xfce;
+Keywords[es]=fondo;tema;fuentes;panel;escritorio;personalización;
+StartupNotify=true
