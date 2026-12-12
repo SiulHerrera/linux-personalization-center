@@ -5,10 +5,6 @@ temas, iconos, cursores, fuentes, pantalla de bloqueo, panel y perfiles en una
 sola aplicación nativa, **con copia de seguridad, verificación y reversión en
 cada cambio**.
 
-> Estado: **0.1.1**. Backend, CLI, GUI e i18n es/en completos y con tests. La
-> validación en vivo sobre el escritorio se entrega como checklist reproducible
-> en [`docs/VALIDATION.md`](docs/VALIDATION.md); no se aplicaron cambios reales
-> para no alterar tu configuración.
 
 ![Panel de inicio](docs/screenshots/dashboard.png)
 
